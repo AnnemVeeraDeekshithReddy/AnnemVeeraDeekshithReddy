@@ -1,5 +1,5 @@
 
-# Hi, I'm Deekshith Reddy 👋
+# Hi, I'm Annem Veera Deekshith Reddy 👋
 
 ### Third-Year Information Science & Engineering Student | Aspiring Software Engineer
 
@@ -9,7 +9,6 @@ I'm a B.E. student at RV Institute of Technology and Management, Bengaluru, pass
 - 💻 Currently strengthening my programming and problem-solving skills.
 - 🌱 Exploring Full-Stack Development and Artificial Intelligence.
 - 🔬 Working on research involving Machine Learning and SMS Spam Detection.
-- 🏆 Participating in Smart India Hackathon (SIH).
 - 🎯 Focused on becoming a skilled Software Engineer.
 
 ---
@@ -44,11 +43,6 @@ An interactive web application that helps people find waste collection centres i
 
 ---
 
-### 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AnnemVeeraDeekshithReddy&show_icons=true&theme=github_dark&hide_border=true)
-
----
 
 ### 🤝 Connect With Me
 
